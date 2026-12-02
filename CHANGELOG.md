@@ -1,3 +1,13 @@
+## v1.2.0 (2026-12-02)
+<!-- lang:zh -->
+- 新增DJI Mini 4 Pro鱼眼读写，以及新增部分部分测试（Beta）机型
+- 重构UI界面优化交互。
+- 优化已知问题和功能
+<!-- lang:en -->
+- Added support for reading/writing DJI Mini 4 Pro fisheye, and included several additional models for testing (Beta).
+- Refactored the UI and optimized user interactions.
+- Optimize known issues and features
+
 ## v1.1.9 (2026-10-23)
 <!-- lang:zh -->
 - 新增DJI MAVIC 3E鱼眼读写
